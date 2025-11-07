@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <!-- 1. 字符编码声明（防中文乱码，必须加） -->
+    <meta charset="UTF-8">
+    <!-- 2. 响应式适配（手机上显示正常，必须加） -->
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta http-equiv="X-UA-Compatible" content="ie=edge">
+
+    <!-- 3. 引入Bootstrap（作业要求，直接用这3行，不用改） -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@4.5.3/dist/css/bootstrap.min.css" integrity="sha384-TX8t27EcRE3e/ihU7zmQxVncDAy5uIKz4rEkgIXeMed4M0jlfIDPvg6uqKI2xXr2" crossorigin="anonymous">
+    <script src="https://code.jquery.com/jquery-3.5.1.slim.min.js" integrity="sha384-DfXdz2htPH0lsSSs5nCTpuj/zy4C+OGpamoFVy38MVBnE+IbbVYUew+OrCXaRkfj" crossorigin="anonymous"></script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@4.5.3/dist/js/bootstrap.bundle.min.js" integrity="sha384-ho+j7jyWK8fNQe+A12Hb8AhRq26LrZ/JpcUGGOn+Y7RsweNrtN/tE3MoK7ZeZDyx" crossorigin="anonymous"></script>
+
+    <!-- 4. 引入自定义CSS文件（后续写自己的样式，作业要求） -->
+    <link href="styles.css" rel="stylesheet">
+    <title>uu's hobbies</title>
+</head>
+<body>
+    hello, welcome to uu's homepage！
+
+    <!-- 导航栏 -->
+    <nav class="navbar navbar-expand-lg navbar-light bg-light shadow">
+        <div class="container">
+            <!-- 导航栏标题（点击跳回主页） -->
+            <a class="navbar-brand fs-2 fw-bold" href="index.html">uu's homepage</a>
+            <!-- 移动端折叠按钮（屏幕小时显示） -->
+            <button class="navbar-toggler" type="button" data-toggle="collapse" data-target="#navbarLinks">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <!-- 导航链接（4个页面） -->
+            <div class="collapse navbar-collapse" id="navbarLinks">
+                <ul class="navbar-nav ml-auto fs-5">
+                    <li class="nav-item">
+                        <a class="nav-link " href="index.html">homepage</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="about.html">about uu</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link active" href="hobbies.html">uu's hobby</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="contact.html">uu's contact</a>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <main class="container my-5">
+        <section>
+            <!-- 标题（水平居中） -->
+            <h2 class="text-center mb-5">uu' hobbies</h2>
+
+            <!-- Bootstrap栅格系统：控制卡片布局（关键！） -->
+            <!-- row：行容器；row-cols-1：手机上1列；row-cols-md-3：电脑上3列；g-4：卡片之间的间距 -->
+            <div class="row row-cols-1 row-cols-md-3 g-4">
+                <!-- 爱好1：第一个卡片 -->
+                <div class="col"> <!-- 列容器，每个卡片占1列 -->
+                    <div class="card h-100 shadow"> <!-- card：Bootstrap卡片类；h-100：卡片等高；shadow：阴影 -->
+                        <!-- 卡片图片（网络图，可替换成自己的） -->
+                        <img src="https://picsum.photos/300/200?1" class="card-img-top" alt="hobbies-1：playing the drum">
+                        <div class="card-body"> <!-- 卡片内容区 -->
+                            <h5 class="card-title fs-3">playing the drum</h5>
+                            <p class="card-text fs-5">I love playing the drum set for several reasons: First, the sense of immersion from the rhythm—being the "rhythm heart" of music, hitting the beats lets me fully focus and forget daily trivialities, which is super healing. Second, it’s a perfect emotional outlet—whether I’m happy or stressed, pounding the drums releases my feelings, much more satisfying than keeping them bottled up. Third, the sense of achievement from progress—from fumbling with beats to playing a full song smoothly, every small step forward fuels my motivation. Fourth, its unique coolness and creativity—different hitting forces and rhythm changes create distinct vibes, allowing me to replicate favorite songs or add my own improvisations. Finally, it fits both solitude and company—practicing alone is a peaceful dialogue with rhythm, while playing with friends brings the joy of tacit collaboration.</p>
+                        </div> <!-- 卡片内容区闭合 -->
+                    </div> <!-- 第一个卡片闭合 -->
+                </div>
+
+                <!-- 爱好2：第二个卡片 -->
+                <div class="col">
+                    <div class="card h-100 shadow">
+                        <img src="https://picsum.photos/300/200?2" class="card-img-top" alt="hobbies-2：painting">
+                        <div class="card-body">
+                            <h5 class="card-title fs-3">painting</h5>
+                            <p class="card-text fs-5">First, it helps me calm down: When drawing, I need to focus on lines, proportions, and details—all worries and distractions fade away temporarily, making it a great stress-relief method. Second, it doesn’t rely on verbal expression: Some thoughts or beautiful scenes I encounter (such as a cat by the road or an old house on the street corner) are hard to put into words, but I can record them directly with a brush—freely and intuitively. Third, it allows me to discover life’s little beauties: To draw realistically, I deliberately observe details I usually overlook, like the veins of leaves, the play of sunlight and shadows, or changes in people’s expressions. Gradually, I’ve learned to appreciate the ordinary moments in life. Finally, the sense of accomplishment is tangible: From being unable to draw "anything recognizable" at first to gradually creating complete works, every small progress makes me happy for a long time. This sense of satisfaction gained through my own efforts is truly precious.</p>
+                        </div> <!-- 补全：第二个卡片内容区闭合 -->
+                    </div> <!-- 补全：第二个卡片闭合 -->
+                </div>
+            </div> <!-- 补全：卡片行容器闭合 -->
+        </section> <!-- 补全：section标签闭合 -->
+    </main>
+
+<!-- 页脚（底部版权信息） -->
+<footer class="bg-dark text-white text-center py-4">
+    <p>© 2025 uu's hobbies | CS50x homework</p>
+</footer>
+
+<!-- 引入JavaScript文件（后续写交互功能，放在body末尾） -->
+<script src="script.js"></script>
+
+</body>
+</html>

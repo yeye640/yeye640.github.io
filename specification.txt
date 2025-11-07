@@ -1,0 +1,26 @@
+# CS50 Homepage 作业说明文件
+
+1. 所用的10个HTML标签（除html、head、body、title、p外）：
+   - nav：导航栏容器
+   - a：超链接（跳转页面）
+   - section：页面内容分块
+   - h1：一级标题（主页名字）
+   - h2：二级标题（关于我、联系我页面标题）
+   - img：插入图片
+   - button：交互按钮
+   - footer：页面底部版权信息
+   - ul：无序列表（关于我页面个人信息）
+   - form：表单容器（联系页面留言表单）
+
+2. 所用的5个CSS属性：
+   - font-family：设置页面字体为Arial
+   - background-color：设置页面背景色为浅灰
+   - border-radius：设置表单和卡片的圆角
+   - box-shadow：给表单和卡片添加阴影
+   - transition：设置卡片hover时的过渡动画
+
+3. JavaScript功能描述（一句话）：
+   实现了主页按钮点击弹窗问候和联系页面表单提交验证反馈的交互功能。
+
+4. Bootstrap功能描述（一句话）：
+   集成了导航栏、卡片、栅格系统、表单组件和响应式布局，美化网站并适配移动设备。
